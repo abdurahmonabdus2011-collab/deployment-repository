@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "menu": "Taomlar",
+    "services": "Xizmatlar",
+    "offers": "Aksiyalar",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "badge": "Issiqqina achchiq taom 🌶️",
+    "title1": "Lazzat olamiga",
+    "title2": "Sho'ng'ing va bahra",
+    "title3": "Oling",
+    "subtitle": "Har bir taom oshpazlik mahorati va ehtirosli mehnat qissasini so'zlaydi",
+    "orderNow": "Hozir buyurtma berish",
+    "watchVideo": "Videoni ko'rish"
+  },
+  "categories": {
+    "subtitle": "MIJOZLAR SEVGAN TAOMLAR",
+    "title": "Ommabop Kategoriyalar",
+    "mainDish": "Asosiy Taomlar",
+    "breakFast": "Nonushta",
+    "dessert": "Desertlar",
+    "browseAll": "Barchasini ko'rish",
+    "dishes": "taomlar",
+    "items": "turli xil"
+  },
+  "special": {
+    "subtitle": "MAXSUS TAOMLAR",
+    "title": "Menyumizdagi Eng Sara Taomlar",
+    "desc": "Taom haqida qisqacha ma'lumot"
+  },
+  "footer": {
+    "desc": "Har bir taom oshpazlik san'ati va mahorat durdonasi bo'lgan lazzatdan bahramand bo'ling",
+    "linksTitle": "Foydali havolalar",
+    "about": "Biz haqimizda",
+    "events": "Tadbirlar",
+    "blogs": "Bloglar",
+    "faq": "Ko'p beriladigan savollar",
+    "menuTitle": "Asosiy Menyular",
+    "offers": "Aksiyalar",
+    "menus": "Menyular",
+    "reservation": "Bron qilish",
+    "contactTitle": "Biz bilan aloqa",
+    "rights": "Barcha huquqlar himoyalangan"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "services": "Services",
+    "offers": "Offers",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Hot spicy Food 🌶️",
+    "title1": "Dive into Delights",
+    "title2": "Of Delectable",
+    "title3": "Food",
+    "subtitle": "Where Each Plate Weaves a Story of Culinary Mastery and Passionate Craftsmanship",
+    "orderNow": "Order Now",
+    "watchVideo": "Watch Video"
+  },
+  "categories": {
+    "subtitle": "CUSTOMER FAVORITES",
+    "title": "Popular Categories",
+    "mainDish": "Main Dish",
+    "breakFast": "Break Fast",
+    "dessert": "Dessert",
+    "browseAll": "Browse All",
+    "dishes": "dishes",
+    "items": "Items"
+  },
+  "special": {
+    "subtitle": "SPECIAL DISHES",
+    "title": "Standout Dishes From Our Menu",
+    "desc": "Description of the item"
+  },
+  "footer": {
+    "desc": "Savor the artistry where every dish is a culinary masterpiece",
+    "linksTitle": "Useful links",
+    "about": "About us",
+    "events": "Events",
+    "blogs": "Blogs",
+    "faq": "FAQ",
+    "menuTitle": "Main Menu",
+    "offers": "Offers",
+    "menus": "Menus",
+    "reservation": "Reservation",
+    "contactTitle": "Contact Us",
+    "rights": "All rights reserved"
+  }
+}
